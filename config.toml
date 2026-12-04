@@ -6,17 +6,17 @@ enabled = true
 patcher-args = """\
   -e "Custom branding" -OappIcon=original \
   """
-direct-dlurl = "https://cloud.doley.qzz.io/f/rbI5/com.google.android.youtube-21.30.216-all.apk"
-version = "21.30.216"
+direct-dlurl = "https://cloud.doley.qzz.io/f/l29S4/com.google.android.youtube-21.35.448-all.apk"
+version = "21.35.448"
 
 [YouTube-Music]
 enabled = true
 patcher-args = """\
   -e "Custom branding" -OappIcon=original \
   """
-direct-dlurl = "https://cloud.doley.qzz.io/f/MWs3/com.google.android.apps.youtube.music-9.30.53-arm64-v8a.apk"
+direct-dlurl = "https://cloud.doley.qzz.io/f/Vl9Tx/com.google.android.apps.youtube.music-9.35.54-arm64-v8a.apk"
 arch = "arm64-v8a"
-version = "9.30.53"
+version = "9.35.54"
 
 [Reddit]
 enabled = true
