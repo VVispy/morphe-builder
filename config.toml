@@ -45,5 +45,5 @@ version = "12.41.0-prod.01"
 enabled = true
 rv-brand = "Hushfeed"
 patches-source = "SysAdminDoc/hushfeed"
-direct-dlurl = "https://cloud.doley.qzz.io/f/2Elsn/com.zhiliaoapp.musically-48.0.4-all.apk"
-version = "48.0.4"
+direct-dlurl = "https://cloud.doley.qzz.io/f/kY5c9/com.zhiliaoapp.musically-48.1.3-all.apk"
+version = "48.1.3"
