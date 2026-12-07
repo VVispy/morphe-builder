@@ -1,13 +1,12 @@
 enable-module-update = true
 parallel-jobs = 1
 
-
 [YouTube]
 patcher-args = """\
   -e "Custom branding" -OappIcon=original \
   """
 direct-dlurl = "https://cloud.doley.qzz.io/f/l29S4/com.google.android.youtube-21.35.448-all.apk"
-
+version = "21.35.448"
 
 [YouTube-Music]
 patcher-args = """\
@@ -15,29 +14,28 @@ patcher-args = """\
   """
 direct-dlurl = "https://cloud.doley.qzz.io/f/Vl9Tx/com.google.android.apps.youtube.music-9.35.54-arm64-v8a.apk"
 arch = "arm64-v8a"
-
+version = "9.35.54"
 
 [Reddit]
 direct-dlurl = "https://cloud.doley.qzz.io/f/0JTp/com.reddit.frontpage-2026.40.0-all.apkm"
-
+version = "2026.40.0"
 
 [Instagram]
 rv-brand = "Piko"
 patches-source = "crimera/piko"
 direct-dlurl = "https://cloud.doley.qzz.io/f/PMqfe/com.instagram.android-456.0.0.53.78-arm64-v8a.apkm"
 arch = "arm64-v8a"
-
-
+version = "456.0.0.53.78"
 
 [Twitter]
 rv-brand = "Piko"
 patches-source = "crimera/piko"
 direct-dlurl = "https://cloud.doley.qzz.io/f/8MXtm/com.twitter.android-12.48.1-prod.01-arm64-v8a.apkm"
 arch = "arm64-v8a"
-
+version = "auto"
 
 [TikTok]
 rv-brand = "Hushfeed"
 patches-source = "SysAdminDoc/hushfeed"
 direct-dlurl = "https://cloud.doley.qzz.io/f/kY5c9/com.zhiliaoapp.musically-48.1.3-all.apk"
-
+version = "48.1.3"
