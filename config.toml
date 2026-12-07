@@ -3,7 +3,6 @@ parallel-jobs = 1
 
 
 [YouTube]
-enabled = true
 patcher-args = """\
   -e "Custom branding" -OappIcon=original \
   """
@@ -11,7 +10,6 @@ direct-dlurl = "https://cloud.doley.qzz.io/f/l29S4/com.google.android.youtube-21
 
 
 [YouTube-Music]
-enabled = true
 patcher-args = """\
   -e "Custom branding" -OappIcon=original \
   """
@@ -20,12 +18,10 @@ arch = "arm64-v8a"
 
 
 [Reddit]
-enabled = true
 direct-dlurl = "https://cloud.doley.qzz.io/f/0JTp/com.reddit.frontpage-2026.40.0-all.apkm"
 
 
 [Instagram]
-enabled = true
 rv-brand = "Piko"
 patches-source = "crimera/piko"
 direct-dlurl = "https://cloud.doley.qzz.io/f/PMqfe/com.instagram.android-456.0.0.53.78-arm64-v8a.apkm"
@@ -34,7 +30,6 @@ arch = "arm64-v8a"
 
 
 [Twitter]
-enabled = true
 rv-brand = "Piko"
 patches-source = "crimera/piko"
 direct-dlurl = "https://cloud.doley.qzz.io/f/8MXtm/com.twitter.android-12.48.1-prod.01-arm64-v8a.apkm"
@@ -42,7 +37,6 @@ arch = "arm64-v8a"
 
 
 [TikTok]
-enabled = true
 rv-brand = "Hushfeed"
 patches-source = "SysAdminDoc/hushfeed"
 direct-dlurl = "https://cloud.doley.qzz.io/f/kY5c9/com.zhiliaoapp.musically-48.1.3-all.apk"
