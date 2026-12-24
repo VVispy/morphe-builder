@@ -25,7 +25,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if ! git checkout origin/update build.md; then
+          RC=0
+          bash .github/scripts/restore-build-md.sh || RC=$?
+          if [ "$RC" -gt 1 ]; then exit "$RC"; fi
+          if [ "$RC" = 1 ]; then
             echo "first time building!"
             echo "SHOULD_BUILD=1" >> $GITHUB_OUTPUT
           else

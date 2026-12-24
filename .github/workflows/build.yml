@@ -30,7 +30,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git checkout origin/update build.md; then
+          RC=0
+          bash .github/scripts/restore-build-md.sh || RC=$?
+          if [ "$RC" -gt 1 ]; then exit "$RC"; fi
+          if [ "$RC" = 0 ]; then
             UPDATE_CFG=$(./build.sh config.toml --config-update)
             if [ "$UPDATE_CFG" ]; then
               echo "'$UPDATE_CFG'"
@@ -116,12 +119,9 @@ jobs:
       
           git add build.md *-update.json
       
-          if ! git diff --cached --quiet; then
-            git commit -m "Bump version ${{ steps.next_ver_code.outputs.NEXT_VER_CODE }}"
-            git push origin HEAD:update
-          else
-            echo "no changes!"
-          fi
+          # always commit, the next run looks up the last release from these bumps
+          git commit --allow-empty -m "Bump version ${{ steps.next_ver_code.outputs.NEXT_VER_CODE }}"
+          git push origin HEAD:update
 
       - name: Report to Telegram
         env:
