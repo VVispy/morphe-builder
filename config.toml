@@ -39,5 +39,5 @@ arch = "arm64-v8a"
 [TikTok]
 rv-brand = "Hushfeed"
 patches-source = "SysAdminDoc/hushfeed"
-direct-dlurl = "https://cloud.doley.qzz.io/f/90lhb/com.zhiliaoapp.musically-48.2.1-all.apk"
-version = "48.2.1"
+direct-dlurl = "https://cloud.doley.qzz.io/f/RO5uB/com.zhiliaoapp.musically-48.3.3-all.apk"
+version = "48.3.3"
