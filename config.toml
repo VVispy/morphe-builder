@@ -24,9 +24,9 @@ direct-dlurl = "https://cloud.doley.qzz.io/f/0JTp/com.reddit.frontpage-2026.40.0
 [Instagram]
 rv-brand = "Piko"
 patches-source = "crimera/piko"
-direct-dlurl = "https://cloud.doley.qzz.io/f/PMqfe/com.instagram.android-456.0.0.53.78-arm64-v8a.apkm"
+direct-dlurl = "https://cloud.doley.qzz.io/f/qklUr/com.instagram.android-458.0.0.58.163-arm64-v8a.apkm"
 arch = "arm64-v8a"
-version = "456.0.0.53.78"
+version = "458.0.0.58.163"
 
 
 [Twitter]
